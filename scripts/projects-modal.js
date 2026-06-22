@@ -63,19 +63,18 @@ const projects = [
   },
   {
     id: "smart-client-portal",
-    name: "Smart Client Portal",
-    tagline: "Client Management Platform",
-    techTags: ["React.js", "Node.js", "MongoDB", "Express"],
+    name: "Smart Client Portal with AI-Powered Data Automation",
+    tagline: "AI-Powered Data Automation Platform",
+    techTags: ["N8N", "OAuth 2.0", "React", "REST APIs", "Git"],
     briefBullets: [
-      "Full-stack client management portal with role-based access",
-      "RESTful API backend with MongoDB integration",
-      "Responsive dashboard with data visualization"
+      "Real-time dashboard with Google Sheets API for instant website updates",
+      "AI automation in N8N using Gemini API and Telegram Bot API",
+      "OAuth 2.0 with Google Sheets and Gmail APIs for automated email notifications"
     ],
     fullBullets: [
-      "Developed full-stack client management portal with role-based access control",
-      "Built RESTful API backend with Node.js, Express, and MongoDB",
-      "Implemented responsive dashboard with data visualization components",
-      "Designed secure authentication flow with JWT tokens"
+      "Developed a real-time dashboard with Google Sheets API for instant website updates",
+      "Built AI automation in N8N using Gemini API and Telegram Bot API for dynamic client data updates",
+      "Integrated OAuth 2.0 with Google Sheets and Gmail APIs for automated email notifications"
     ],
     repoUrl: null
   },

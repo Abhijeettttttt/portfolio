@@ -4,7 +4,7 @@
 @keyframes fadeInUp {
   from {
     opacity: 0;
-    transform: translateY(20px);
+    transform: translateY(30px);
   }
   to {
     opacity: 1;
@@ -12,25 +12,69 @@
   }
 }
 
-/* Hero entrance animation — plays on page load, 500ms */
-.hero-animate {
-  animation: fadeInUp 500ms ease forwards;
+/* Subtle scale in */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.96);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
 }
 
-/* Elements waiting to be animated start hidden and offset */
+/* Hero entrance animation */
+.hero-animate {
+  animation: fadeInUp 600ms ease forwards;
+}
+
+/* Elements waiting to be animated */
 .animate-target {
   opacity: 0;
-  transform: translateY(20px);
+  transform: translateY(30px);
 }
 
-/* When .animate-in is added, transition to final visible state */
+/* When .animate-in is added via JS */
 .animate-in {
   opacity: 1;
   transform: translateY(0);
-  transition: opacity 400ms ease, transform 400ms ease;
+  transition: opacity 500ms ease, transform 500ms ease;
 }
 
-/* Respect prefers-reduced-motion: disable all animations */
+/* Stagger children animation */
+.animate-in .bento-card,
+.animate-in .exp-card,
+.animate-in .project-card,
+.animate-in .skill-group {
+  opacity: 0;
+  animation: fadeInUp 500ms ease forwards;
+}
+
+.animate-in .bento-card:nth-child(1),
+.animate-in .exp-card:nth-child(1),
+.animate-in .project-card:nth-child(1),
+.animate-in .skill-group:nth-child(1) { animation-delay: 0ms; }
+
+.animate-in .bento-card:nth-child(2),
+.animate-in .exp-card:nth-child(2),
+.animate-in .project-card:nth-child(2),
+.animate-in .skill-group:nth-child(2) { animation-delay: 100ms; }
+
+.animate-in .bento-card:nth-child(3),
+.animate-in .exp-card:nth-child(3),
+.animate-in .project-card:nth-child(3),
+.animate-in .skill-group:nth-child(3) { animation-delay: 200ms; }
+
+.animate-in .bento-card:nth-child(4),
+.animate-in .exp-card:nth-child(4),
+.animate-in .project-card:nth-child(4),
+.animate-in .skill-group:nth-child(4) { animation-delay: 300ms; }
+
+.animate-in .project-card:nth-child(5) { animation-delay: 400ms; }
+.animate-in .project-card:nth-child(6) { animation-delay: 500ms; }
+
+/* Respect prefers-reduced-motion */
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
@@ -48,5 +92,13 @@
 
   .animate-in {
     transition: none;
+  }
+
+  .animate-in .bento-card,
+  .animate-in .exp-card,
+  .animate-in .project-card,
+  .animate-in .skill-group {
+    opacity: 1;
+    animation: none;
   }
 }

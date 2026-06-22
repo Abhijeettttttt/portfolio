@@ -5,38 +5,24 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Abhijeet Raj | Portfolio</title>
 
-  <!-- Critical CSS: inlined for fast first paint -->
-  <style>
-    *,*::before,*::after{box-sizing:border-box}
-    html,body,h1,h2,h3,p,ul,ol,li{margin:0;padding:0}
-    html{scroll-behavior:smooth}
-    body{font-family:'Segoe UI',-apple-system,BlinkMacSystemFont,'Roboto',sans-serif;font-size:16px;line-height:1.6;color:#2d3436;background-color:#e0e5ec;min-height:100vh;overflow-x:hidden}
-    header{position:fixed;top:0;left:0;right:0;width:100%;z-index:1000;background-color:#e0e5ec}
-    nav{max-width:1400px;margin:0 auto;padding:1rem 1.5rem;display:flex;align-items:center;justify-content:space-between}
-    .nav-logo{font-size:1.25rem;font-weight:700;color:#0984e3;text-decoration:none}
-    .nav-links{display:flex;gap:1.5rem;align-items:center;list-style:none}
-    .nav-links a{font-size:.95rem;font-weight:500;color:#4a5568;padding:.5rem 1rem;border-radius:9999px;text-decoration:none}
-    .hamburger{display:none}
-    main{max-width:1400px;margin-left:auto;margin-right:auto;padding-top:70px}
-    #hero{min-height:calc(100vh - 80px);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;gap:1.5rem;padding:2rem 1.5rem}
-    #hero h1{font-size:clamp(2.5rem,5vw,4rem);font-weight:700;line-height:1.2}
-    section{padding:4rem 1.5rem}
-    h2{font-size:2rem;font-weight:600;text-align:center;margin-bottom:1.5rem;color:#0984e3}
-  </style>
+  <!-- Google Fonts: DM Serif Display + Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 
-  <!-- CSS: linked in design-specified order -->
-  <link rel="stylesheet" href="styles/neomorphism.css">
   <link rel="stylesheet" href="styles/main.css">
   <link rel="stylesheet" href="styles/responsive.css">
   <link rel="stylesheet" href="styles/animations.css">
 </head>
 <body>
   <!-- Navigation -->
-  <header class="neo-raised">
+  <header>
     <nav id="navbar" aria-label="Main navigation">
-      <a href="#hero" class="nav-logo">Portfolio</a>
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">&#9670;</span> Abhijeet's Portfolio
+      </a>
 
-      <button class="hamburger neo-btn" aria-label="Toggle navigation menu" aria-expanded="false">
+      <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
         <span class="hamburger-line"></span>
@@ -44,77 +30,70 @@
 
       <ul class="nav-links">
         <li><a href="#about">About</a></li>
-        <li><a href="#education">Education</a></li>
         <li><a href="#experience">Experience</a></li>
-        <li><a href="#skills">Skills</a></li>
         <li><a href="#projects">Projects</a></li>
-        <li><a href="#certifications">Certifications</a></li>
         <li><a href="#contact">Contact</a></li>
       </ul>
+
+      <div class="nav-cta">
+        <button class="theme-toggle" aria-label="Toggle dark mode" title="Toggle dark/light mode">
+          <svg class="icon-sun" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/></svg>
+          <svg class="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+        <a href="JAN_CV_ABHIJEET.pdf" class="btn-ghost" target="_blank">Resume</a>
+        <a href="#contact" class="btn-primary">Get in Touch</a>
+      </div>
     </nav>
   </header>
 
   <main>
     <!-- Hero Section -->
     <section id="hero" class="hero-animate" aria-label="Introduction">
-      <h1>Abhijeet Raj</h1>
-      <p class="tagline">Data &amp; Automation Engineer | Full-Stack Developer | AI Enthusiast</p>
-
-      <div class="social-icons">
-        <a href="mailto:abhijeetchauhan9631@gmail.com" aria-label="Send email" class="neo-btn icon-btn">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
-            <path d="M22 7l-10 7L2 7"></path>
-          </svg>
-        </a>
-        <a href="https://linkedin.com/in/abhijeetraj" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="neo-btn icon-btn">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-            <rect x="2" y="9" width="4" height="12"></rect>
-            <circle cx="4" cy="4" r="2"></circle>
-          </svg>
-        </a>
-        <a href="https://github.com/abhijeetraj" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="neo-btn icon-btn">
-          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-            <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
-          </svg>
-        </a>
-      </div>
-
-      <a href="#projects" class="neo-btn cta-btn">View My Work</a>
+      <h1>Better Code, Bigger Impact</h1>
+      <p class="hero-subtitle">Data & Automation Engineer at Ericsson. I build efficient pipelines, automation systems, and full-stack applications with a focus on clean design and scalable architecture.</p>
     </section>
 
-    <!-- About Section -->
-    <section id="about" class="animate-target" aria-label="About">
-      <h2>About Me</h2>
-      <div class="neo-card" style="max-width: 100%;">
-        <p>I'm Abhijeet, a Computer Science graduate from VIT Vellore, currently working as a Data and Automation Engineer at Ericsson, Bangalore. I build efficient data pipelines, automation systems, and full-stack applications, with a strong interest in AI-driven solutions and clean system design.</p>
-        <p style="margin-top: 1rem;">Originally from Patna, Bihar, I moved to Bangalore to begin my professional journey. I enjoy working at the intersection of data engineering, automation, and software development, turning complex problems into reliable, scalable systems.</p>
-        <p style="margin-top: 1rem;">Outside of work, I'm someone who values depth over noise. I keep a small circle of close friends, prefer quiet evenings over crowded scenes, and spend my downtime watching travel vlogs, documentaries, and anything about space. The vastness of it keeps things in perspective. I also enjoy tech side projects and gaming when the mood hits. I believe good engineering is a lot like good communication: clear, consistent, and built to last.</p>
-      </div>
-    </section>
+    <!-- Bento Grid - About & Highlights -->
+    <section id="about" class="bento-section animate-target" aria-label="About & Highlights">
+      <div class="bento-grid">
+        <!-- Card 1: About -->
+        <div class="bento-card bento-large">
+          <h3>Data & Automation<br>Engineer</h3>
+          <p>Currently at Ericsson, Bangalore. I design data pipelines, automation workflows, and full-stack applications. VIT Vellore CS grad with a passion for AI-driven solutions and clean system design.</p>
+          <div class="card-badge">
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/>
+            </svg>
+          </div>
+        </div>
 
-    <!-- Education Section -->
-    <section id="education" class="animate-target" aria-label="Education">
-      <h2>Education</h2>
-      <div class="cards-container">
-        <div class="neo-card">
-          <h3>VIT Vellore</h3>
-          <p>B.Tech Computer Science and Engineering</p>
-          <p>CGPA 8.80/10</p>
-          <p>2022–2026 (Expected)</p>
+        <!-- Card 2: Experience -->
+        <div class="bento-card bento-large bento-dark">
+          <h3>3 Professional<br>Roles</h3>
+          <p>From frontend development at Krizpay to AI at Kalki NI, and now Data Engineering at Ericsson. Each role building on the last.</p>
+          <div class="card-stat">
+            <span class="stat-number">2025</span>
+            <span class="stat-label">Career Start</span>
+          </div>
         </div>
-        <div class="neo-card">
-          <h3>Gyansthali High School</h3>
-          <p>Senior Secondary (CBSE)</p>
-          <p>79.2%</p>
-          <p>2020–2022</p>
+
+        <!-- Card 3: Education -->
+        <div class="bento-card">
+          <h3>360° Technical<br>Education</h3>
+          <p>B.Tech CSE from VIT Vellore with 8.83 CGPA. Certified in Azure AI, Oracle Cloud, and Python programming.</p>
+          <div class="card-badge">
+            <span class="badge-text">8.83</span>
+          </div>
         </div>
-        <div class="neo-card">
-          <h3>Lohia Nagar Mt. Carmel High School</h3>
-          <p>Secondary (ICSE)</p>
-          <p>78.6%</p>
-          <p>2018–2020</p>
+
+        <!-- Card 4: Certifications -->
+        <div class="bento-card">
+          <h3>Industry<br>Certified</h3>
+          <p>Azure AI Engineer Associate, Oracle Cloud Data Science Professional, and more. Always learning, always building.</p>
+          <div class="card-icons">
+            <span class="cert-icon">MS</span>
+            <span class="cert-icon">OCI</span>
+          </div>
         </div>
       </div>
     </section>
@@ -122,367 +101,196 @@
     <!-- Experience Section -->
     <section id="experience" class="animate-target" aria-label="Experience">
       <h2>Experience</h2>
-      <div class="cards-container">
-        <div class="neo-card">
+      <div class="experience-timeline">
+        <div class="exp-card">
+          <div class="exp-period">Mar 2026 – Present</div>
           <h3>Data and Automation Engineer</h3>
-          <p><strong>Ericsson</strong></p>
-          <p>March 2025 – Present</p>
-          <p>Automating data pipelines and analytics workflows</p>
+          <p class="exp-company">Ericsson, Bangalore</p>
+          <p>Automating data pipelines and analytics workflows. Building scalable systems for enterprise-level data processing.</p>
+          <div class="exp-tags">
+            <span>Python</span>
+            <span>SAP BDC</span>
+            <span>Snowflake</span>
+            <span>N8N</span>
+            <span>REST APIs</span>
+          </div>
         </div>
-        <div class="neo-card">
+        <div class="exp-card">
+          <div class="exp-period">Apr 2025 – Jun 2025</div>
           <h3>AI Intern</h3>
-          <p><strong>Kalki NI</strong></p>
-          <p>Apr 2025 – Jun 2025</p>
-          <p>Developing AI/ML models and integration solutions</p>
+          <p class="exp-company">Kalki NI</p>
+          <p>Developing AI/ML models and integration solutions for real-world applications.</p>
+          <div class="exp-tags">
+            <span>Python</span>
+            <span>Machine Learning</span>
+            <span>AI</span>
+            <span>APIs</span>
+          </div>
         </div>
-        <div class="neo-card">
+        <div class="exp-card">
+          <div class="exp-period">Feb 2025 – May 2025</div>
           <h3>Frontend Intern</h3>
-          <p><strong>Krizpay (VITTBI)</strong></p>
-          <p>Feb 2025 – May 2025</p>
-          <p>Building responsive frontend interfaces under VIT TBI</p>
+          <p class="exp-company">Krizpay (VIT TBI)</p>
+          <p>Building responsive frontend interfaces under VIT's Technology Business Incubator.</p>
+          <div class="exp-tags">
+            <span>React</span>
+            <span>JavaScript</span>
+            <span>CSS</span>
+            <span>Git</span>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="animate-target" aria-label="Skills">
-      <h2>Skills</h2>
-      <div class="skills-container">
 
-        <div class="skill-category">
-          <h3>Languages</h3>
-          <div class="skill-tags">
-            <span class="skill-tag neo-raised">Java</span>
-            <span class="skill-tag neo-raised">Python</span>
-            <span class="skill-tag neo-raised">JavaScript</span>
-            <span class="skill-tag neo-raised">SQL</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Web Development</h3>
-          <div class="skill-tags">
-            <span class="skill-tag neo-raised">React.js</span>
-            <span class="skill-tag neo-raised">Node.js</span>
-            <span class="skill-tag neo-raised">CSS3</span>
-            <span class="skill-tag neo-raised">MongoDB</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>ML &amp; Data Science</h3>
-          <div class="skill-tags">
-            <span class="skill-tag neo-raised">Seaborn</span>
-            <span class="skill-tag neo-raised">Pandas</span>
-            <span class="skill-tag neo-raised">NumPy</span>
-            <span class="skill-tag neo-raised">Matplotlib</span>
-            <span class="skill-tag neo-raised">TensorFlow</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Cloud &amp; Dev Tools</h3>
-          <div class="skill-tags">
-            <span class="skill-tag neo-raised">Azure</span>
-            <span class="skill-tag neo-raised">AWS</span>
-            <span class="skill-tag neo-raised">Git</span>
-            <span class="skill-tag neo-raised">GitHub</span>
-            <span class="skill-tag neo-raised">VS Code</span>
-            <span class="skill-tag neo-raised">Postman</span>
-          </div>
-        </div>
-
-        <div class="skill-category">
-          <h3>Practices</h3>
-          <div class="skill-tags">
-            <span class="skill-tag neo-raised">Agile</span>
-            <span class="skill-tag neo-raised">Scrum</span>
-            <span class="skill-tag neo-raised">SDLC</span>
-            <span class="skill-tag neo-raised">Code Reviews</span>
-          </div>
-        </div>
-
-      </div>
-
-      <!-- Touch interaction for skill tags -->
-      <script>
-        (function() {
-          var tags = document.querySelectorAll('.skill-tag');
-          tags.forEach(function(tag) {
-            tag.addEventListener('touchstart', function() {
-              tag.classList.remove('neo-raised');
-              tag.classList.add('neo-inset');
-              setTimeout(function() {
-                tag.classList.remove('neo-inset');
-                tag.classList.add('neo-raised');
-              }, 300);
-            }, { passive: true });
-          });
-        })();
-      </script>
-    </section>
 
     <!-- Projects Section -->
     <section id="projects" class="animate-target" aria-label="Projects">
       <h2>Projects</h2>
-      <div class="cards-container projects-grid">
+      <div class="projects-bento">
 
-        <!-- GeoLive -->
-        <div class="neo-card project-card" data-project-id="geolive">
-          <h3>GeoLive</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">Next.js</span>
-            <span class="tech-tag neo-raised">TypeScript</span>
-            <span class="tech-tag neo-raised">Tailwind CSS</span>
-            <span class="tech-tag neo-raised">Leaflet.js</span>
-            <span class="tech-tag neo-raised">Framer Motion</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Live geopolitics dashboard with interactive world map</li>
-              <li>Integrated GNews, NewsData, GDELT APIs with fallback strategy</li>
-              <li>Significance scoring engine (1–10) for event prioritization</li>
-            </ul>
+        <div class="project-card project-large" data-project-id="smart-client-portal">
+          <div class="project-content">
+            <h3>Smart Client Portal with AI-Powered Data Automation</h3>
+            <p>Real-time dashboard with Google Sheets API, AI automation via N8N, and OAuth 2.0 integration for automated notifications.</p>
+            <div class="project-tags">
+              <span>N8N</span>
+              <span>OAuth 2.0</span>
+              <span>React</span>
+              <span>REST APIs</span>
+              <span>Git</span>
+            </div>
           </div>
         </div>
 
-        <!-- Last Attempt -->
-        <div class="neo-card project-card" data-project-id="last-attempt">
-          <h3>Last Attempt</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">React 18</span>
-            <span class="tech-tag neo-raised">TypeScript</span>
-            <span class="tech-tag neo-raised">Tailwind CSS</span>
-            <span class="tech-tag neo-raised">Vite</span>
-            <span class="tech-tag neo-raised">Fuse.js</span>
-            <span class="tech-tag neo-raised">Recharts</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Centralized SPA for 500+ competitive exams across India</li>
-              <li>Client-side fuzzy search with interactive visualizations</li>
-              <li>WCAG 2.1 AA compliant with 187 unit tests</li>
-            </ul>
+        <div class="project-card" data-project-id="geolive">
+          <div class="project-content">
+            <h3>GeoLive</h3>
+            <p>Live geopolitics dashboard with interactive world map. Integrated GNews, NewsData, GDELT APIs with significance scoring engine.</p>
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Leaflet.js</span>
+            </div>
           </div>
         </div>
 
-        <!-- Personality-Mimicking AI Chatbot -->
-        <div class="neo-card project-card" data-project-id="personality-chatbot">
-          <h3>Personality-Mimicking AI Chatbot</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">Next.js</span>
-            <span class="tech-tag neo-raised">TypeScript</span>
-            <span class="tech-tag neo-raised">Tailwind CSS</span>
-            <span class="tech-tag neo-raised">Groq API</span>
-            <span class="tech-tag neo-raised">Llama 3.3</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Real-time AI chatbot replicating communication style</li>
-              <li>Personality extraction from WhatsApp chat logs</li>
-              <li>Custom sticker response with keyword triggers</li>
-            </ul>
+        <div class="project-card" data-project-id="last-attempt">
+          <div class="project-content">
+            <h3>Last Attempt</h3>
+            <p>Centralized SPA for 500+ competitive exams across India. WCAG 2.1 AA compliant with 187 unit tests.</p>
+            <div class="project-tags">
+              <span>React 18</span>
+              <span>TypeScript</span>
+              <span>Vite</span>
+            </div>
           </div>
         </div>
 
-        <!-- Smart Client Portal -->
-        <div class="neo-card project-card" data-project-id="smart-client-portal">
-          <h3>Smart Client Portal</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">React.js</span>
-            <span class="tech-tag neo-raised">Node.js</span>
-            <span class="tech-tag neo-raised">MongoDB</span>
-            <span class="tech-tag neo-raised">Express</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Full-stack client portal with role-based access</li>
-              <li>RESTful API with MongoDB integration</li>
-              <li>Responsive dashboard with data visualization</li>
-            </ul>
+        <div class="project-card" data-project-id="personality-chatbot">
+          <div class="project-content">
+            <h3>AI Chatbot</h3>
+            <p>Real-time personality-mimicking chatbot. Extracts communication style from WhatsApp logs.</p>
+            <div class="project-tags">
+              <span>Next.js</span>
+              <span>Groq API</span>
+              <span>Llama 3.3</span>
+            </div>
           </div>
         </div>
 
-        <!-- Bus Tracking Application -->
-        <div class="neo-card project-card" data-project-id="bus-tracking">
-          <h3>Bus Tracking Application</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">JavaScript</span>
-            <span class="tech-tag neo-raised">Node.js</span>
-            <span class="tech-tag neo-raised">Maps API</span>
-            <span class="tech-tag neo-raised">WebSocket</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Real-time bus location tracking with live map</li>
-              <li>WebSocket position streaming for minimal latency</li>
-              <li>Route visualization and ETA estimation</li>
-            </ul>
+        <div class="project-card" data-project-id="bus-tracking">
+          <div class="project-content">
+            <h3>Bus Tracker</h3>
+            <p>Real-time bus location tracking with WebSocket streaming, route visualization, and ETA estimation.</p>
+            <div class="project-tags">
+              <span>JavaScript</span>
+              <span>WebSocket</span>
+              <span>Maps API</span>
+            </div>
           </div>
         </div>
 
-        <!-- Shinelix -->
-        <div class="neo-card project-card" data-project-id="shinelix">
-          <h3>Shinelix</h3>
-          <div class="tech-tags">
-            <span class="tech-tag neo-raised">React.js</span>
-            <span class="tech-tag neo-raised">CSS3</span>
-            <span class="tech-tag neo-raised">JavaScript</span>
-            <span class="tech-tag neo-raised">Node.js</span>
-          </div>
-          <div class="project-bullets">
-            <ul>
-              <li>Professional services platform with modern UI</li>
-              <li>Component-based architecture with reusable elements</li>
-              <li>Optimized for performance and SEO</li>
-            </ul>
+        <div class="project-card" data-project-id="shinelix">
+          <div class="project-content">
+            <h3>Shinelix</h3>
+            <p>Professional services platform with component-based architecture, optimized for performance and SEO.</p>
+            <div class="project-tags">
+              <span>React.js</span>
+              <span>CSS3</span>
+              <span>Node.js</span>
+            </div>
           </div>
         </div>
 
       </div>
-    </section>
-
-    <!-- Certifications Section -->
-    <section id="certifications" class="animate-target" aria-label="Certifications">
-      <h2>Certifications</h2>
-      <div class="carousel-wrapper">
-        <button class="carousel-btn carousel-prev neo-btn" aria-label="Previous certification">&#8249;</button>
-        <div class="carousel-track">
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">Microsoft</p>
-            <p class="cert-name">Azure AI Engineer Associate (AI-102)</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">Oracle</p>
-            <p class="cert-name">Oracle Cloud Infrastructure 2025 Data Science Professional</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">Oracle</p>
-            <p class="cert-name">Oracle Certified Foundations Associate</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">TCS</p>
-            <p class="cert-name">TCS iON Career Edge</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">Accenture</p>
-            <p class="cert-name">Accenture Nordics Software Engineering Simulation</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">University of Michigan</p>
-            <p class="cert-name">Programming for Everybody (Python)</p>
-          </div>
-          <div class="neo-card cert-card">
-            <p class="cert-issuer">University of Michigan</p>
-            <p class="cert-name">C for Everyone</p>
-          </div>
-        </div>
-        <button class="carousel-btn carousel-next neo-btn" aria-label="Next certification">&#8250;</button>
-      </div>
-      <div class="carousel-dots"></div>
-
-      <script>
-        (function() {
-          var track = document.querySelector('.carousel-track');
-          var prevBtn = document.querySelector('.carousel-prev');
-          var nextBtn = document.querySelector('.carousel-next');
-          var dotsContainer = document.querySelector('.carousel-dots');
-          var cards = track.querySelectorAll('.cert-card');
-          var totalCards = cards.length;
-
-          function getCardWidth() {
-            return cards[0].offsetWidth + 24; // card width + gap
-          }
-
-          // Create dots
-          for (var i = 0; i < totalCards; i++) {
-            var dot = document.createElement('button');
-            dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-            dot.setAttribute('aria-label', 'Go to certification ' + (i + 1));
-            dot.dataset.index = i;
-            dot.addEventListener('click', function() {
-              var idx = parseInt(this.dataset.index);
-              track.scrollTo({ left: idx * getCardWidth(), behavior: 'smooth' });
-            });
-            dotsContainer.appendChild(dot);
-          }
-
-          var dots = dotsContainer.querySelectorAll('.carousel-dot');
-
-          prevBtn.addEventListener('click', function() {
-            track.scrollBy({ left: -getCardWidth(), behavior: 'smooth' });
-          });
-
-          nextBtn.addEventListener('click', function() {
-            track.scrollBy({ left: getCardWidth(), behavior: 'smooth' });
-          });
-
-          // Update active dot on scroll
-          track.addEventListener('scroll', function() {
-            var index = Math.round(track.scrollLeft / getCardWidth());
-            dots.forEach(function(dot, i) {
-              dot.classList.toggle('active', i === index);
-            });
-          });
-        })();
-      </script>
     </section>
 
     <!-- Contact Section -->
     <section id="contact" class="animate-target" aria-label="Contact">
-      <h2>Contact</h2>
-
-      <div class="contact-info">
-        <a href="mailto:abhijeetchauhan9631@gmail.com" class="contact-link">abhijeetchauhan9631@gmail.com</a>
-        <a href="tel:+919142257108" class="contact-link">+91 9142257108</a>
-        <div class="contact-social">
-          <a href="https://linkedin.com/in/abhijeetraj" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile" class="neo-btn icon-btn">
-            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"></path>
-              <rect x="2" y="9" width="4" height="12"></rect>
-              <circle cx="4" cy="4" r="2"></circle>
-            </svg>
-          </a>
-          <a href="https://github.com/abhijeetraj" target="_blank" rel="noopener noreferrer" aria-label="GitHub profile" class="neo-btn icon-btn">
-            <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
-              <path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"></path>
-            </svg>
-          </a>
+      <div class="contact-container">
+        <div class="contact-left">
+          <h2>Let's Work Together</h2>
+          <p>Have a project in mind or just want to connect? Drop me a message and I'll get back to you.</p>
+          <div class="contact-details">
+            <a href="mailto:abhijeetchauhan9631@gmail.com" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M22 7l-10 7L2 7"/></svg>
+              abhijeetchauhan9631@gmail.com
+            </a>
+            <a href="tel:+919142257108" class="contact-link">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              +91 9142257108
+            </a>
+            <div class="social-links">
+              <a href="https://www.linkedin.com/in/abhijeet-raj-84548b289/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-4 0v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+              </a>
+              <a href="https://github.com/Abhijeettttttt" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+              </a>
+            </div>
+          </div>
         </div>
+        <form id="contact-form" class="contact-form" novalidate>
+          <div class="form-group">
+            <label for="name">Name</label>
+            <input type="text" id="name" name="name" required maxlength="100" placeholder="Your name">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" required maxlength="254" placeholder="Your email">
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" required maxlength="1000" placeholder="Your message"></textarea>
+            <span class="error-message" aria-live="polite"></span>
+          </div>
+          <button type="submit" class="btn-submit">Send Message</button>
+          <p class="success-message" aria-live="polite"></p>
+        </form>
       </div>
-
-      <form id="contact-form" class="contact-form" novalidate>
-        <div class="form-group">
-          <label for="name">Name</label>
-          <input type="text" id="name" name="name" required maxlength="100" class="neo-inset" placeholder="Your name">
-          <span class="error-message" aria-live="polite"></span>
-        </div>
-        <div class="form-group">
-          <label for="email">Email</label>
-          <input type="email" id="email" name="email" required maxlength="254" class="neo-inset" placeholder="Your email">
-          <span class="error-message" aria-live="polite"></span>
-        </div>
-        <div class="form-group">
-          <label for="message">Message</label>
-          <textarea id="message" name="message" required maxlength="1000" class="neo-inset" placeholder="Your message"></textarea>
-          <span class="error-message" aria-live="polite"></span>
-        </div>
-        <button type="submit" class="neo-btn submit-btn">Send Message</button>
-        <p class="success-message" aria-live="polite"></p>
-      </form>
     </section>
   </main>
 
   <!-- Footer -->
   <footer>
-    <p>&copy; 2025 Abhijeet Raj. All rights reserved.</p>
+    <div class="footer-content">
+      <p>&copy; 2025 Abhijeet Raj. Built with care.</p>
+      <div class="footer-links">
+        <a href="https://www.linkedin.com/in/abhijeet-raj-84548b289/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://github.com/Abhijeettttttt" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:abhijeetchauhan9631@gmail.com">Email</a>
+      </div>
+    </div>
   </footer>
 
   <!-- Project Modal -->
   <div id="project-modal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
     <div class="modal-backdrop"></div>
-    <div class="modal-content neo-card">
-      <button class="modal-close neo-btn" aria-label="Close modal">&times;</button>
+    <div class="modal-content">
+      <button class="modal-close" aria-label="Close modal">&times;</button>
       <h3 id="modal-title"></h3>
       <div class="modal-tech-tags"></div>
       <ul class="modal-description"></ul>
@@ -490,7 +298,7 @@
     </div>
   </div>
 
-  <!-- JS: linked with defer for non-render-blocking load -->
+  <script src="scripts/theme-toggle.js"></script>
   <script src="scripts/navigation.js" defer></script>
   <script type="module" src="scripts/animations.js"></script>
   <script src="scripts/form-validation.js" defer></script>

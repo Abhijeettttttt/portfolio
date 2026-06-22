@@ -45,15 +45,15 @@ const Navigation = (function () {
   }
 
   /**
-   * Set the active nav link by adding .neo-inset and removing it from others.
+   * Set the active nav link by adding .active and removing it from others.
    */
   function setActiveLink(sectionId) {
     navLinkAnchors.forEach(function (link) {
       const href = link.getAttribute('href');
       if (href === '#' + sectionId) {
-        link.classList.add('neo-inset');
+        link.classList.add('active');
       } else {
-        link.classList.remove('neo-inset');
+        link.classList.remove('active');
       }
     });
   }
