@@ -1,0 +1,32 @@
+Project 1:
+GeoLive — Built a real-time geopolitical intelligence dashboard with Next.js, TypeScript, and Leaflet.js featuring live news APIs, interactive world map, event significance scoring, and dark/light mode.
+
+Bullet-point format (recommended for resume):
+
+GeoLive — Real-Time Geopolitical Intelligence Dashboard Next.js 16 · TypeScript · Tailwind CSS · Leaflet.js · Framer Motion
+
+Designed and developed a full-stack live geopolitics dashboard with an interactive world map, real-time event tracking, and country-level analysis
+Integrated GNews, NewsData, and GDELT APIs for live headline aggregation with fallback strategy and 60-second polling
+Built a significance scoring engine (1–10) to prioritize global events by impact, recency, and countries involved
+Implemented three-panel responsive UI with smooth Framer Motion animations, glassmorphism design, and dark/light theme support
+Deployed on Vercel with CI/CD via GitHub integration
+
+
+Project 2:
+Last Attempt — Exam Discovery Portal React 18 · TypeScript · Tailwind CSS · Vite · Fuse.js · Recharts
+
+Built a centralized single-page application for discovering 500+ competitive and professional exams across India (national and state-level). Implemented client-side fuzzy search with Fuse.js, interactive data visualizations for pass-chance statistics using Recharts, hierarchical syllabus navigation, and state/category filtering covering all 28 states and 8 union territories. Designed a polymorphic theme system with CSS custom properties, responsive layouts (320px–2560px), WCAG 2.1 AA accessibility compliance, and React Error Boundaries for graceful failure handling. Achieved 187 passing unit tests with Vitest. Deployed on Vercel with static JSON data layer for zero-backend architecture.
+
+
+Project 3:
+Personality-Mimicking AI Chatbot
+
+Built a real-time conversational AI chatbot that replicates a specific person's communication style, personality traits, and behavioral patterns using LLM prompt engineering.
+
+Developed a Next.js (App Router) web app with TypeScript and Tailwind CSS, deployed on Vercel
+Engineered a personality extraction pipeline that processes WhatsApp chat logs and behavioral analysis reports into structured personality profiles
+Designed a custom system prompt architecture combining NLP-extracted vocabulary patterns, emoji frequency analysis, and phrase detection (3+ occurrence threshold) from 500+ messages
+Integrated Groq API (Llama 3.3 70B) with conversation history management, token budget enforcement (8000 tokens), and graceful error handling
+Built a custom sticker response system with keyword-triggered image delivery parsed from LLM output
+Implemented stateless session management, input validation, and 30s client-side timeout with retry mechanism
+Tech Stack: Next.js, TypeScript, Tailwind CSS, Groq/Llama 3.3, Vitest, fast-check (property-based testing)

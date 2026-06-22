@@ -1,0 +1,88 @@
+/* Neomorphism design system variables and utility classes */
+
+:root {
+  /* Base colors */
+  --neo-bg: #e0e5ec;
+  --neo-light-shadow: #ffffff;
+  --neo-dark-shadow: #a3b1c6;
+
+  /* Raised element (convex) */
+  --neo-raised-offset: 8px;
+  --neo-raised-blur: 16px;
+  --neo-raised-shadow:
+    calc(-1 * var(--neo-raised-offset)) calc(-1 * var(--neo-raised-offset)) var(--neo-raised-blur) var(--neo-light-shadow),
+    var(--neo-raised-offset) var(--neo-raised-offset) var(--neo-raised-blur) var(--neo-dark-shadow);
+
+  /* Inset element (concave / pressed) */
+  --neo-inset-shadow:
+    inset calc(-1 * var(--neo-raised-offset)) calc(-1 * var(--neo-raised-offset)) var(--neo-raised-blur) var(--neo-light-shadow),
+    inset var(--neo-raised-offset) var(--neo-raised-offset) var(--neo-raised-blur) var(--neo-dark-shadow);
+
+  /* Card border-radius */
+  --neo-card-radius: 15px;
+
+  /* Button border-radius (pill) */
+  --neo-btn-radius: 9999px;
+
+  /* Transition timing */
+  --neo-transition: 200ms ease;
+}
+
+/* Mobile override (<768px): reduce shadow offset and blur by 50% */
+@media (max-width: 767px) {
+  :root {
+    --neo-raised-offset: 4px;
+    --neo-raised-blur: 8px;
+  }
+}
+
+/* === Utility Classes === */
+
+/* Raised (convex) shadow */
+.neo-raised {
+  background: var(--neo-bg);
+  box-shadow: var(--neo-raised-shadow);
+  transition: box-shadow var(--neo-transition);
+}
+
+/* Inset (concave / pressed) shadow */
+.neo-inset {
+  background: var(--neo-bg);
+  box-shadow: var(--neo-inset-shadow);
+  transition: box-shadow var(--neo-transition);
+}
+
+/* Card: raised shadow + 15px border-radius */
+.neo-card {
+  background: var(--neo-bg);
+  box-shadow: var(--neo-raised-shadow);
+  border-radius: var(--neo-card-radius);
+  transition: box-shadow 150ms ease;
+}
+
+/* Card hover: lift effect — offset +2px, blur +4px */
+.neo-card:hover {
+  box-shadow:
+    calc(-1 * (var(--neo-raised-offset) + 2px)) calc(-1 * (var(--neo-raised-offset) + 2px)) calc(var(--neo-raised-blur) + 4px) var(--neo-light-shadow),
+    calc(var(--neo-raised-offset) + 2px) calc(var(--neo-raised-offset) + 2px) calc(var(--neo-raised-blur) + 4px) var(--neo-dark-shadow);
+}
+
+/* Button: pill shape + raised shadow */
+.neo-btn {
+  background: var(--neo-bg);
+  box-shadow: var(--neo-raised-shadow);
+  border-radius: var(--neo-btn-radius);
+  border: none;
+  cursor: pointer;
+  transition: box-shadow var(--neo-transition);
+}
+
+/* Button hover: transition to inset (pressed) */
+.neo-btn:hover:not(.cta-btn):not(.submit-btn) {
+  box-shadow: var(--neo-inset-shadow);
+}
+
+/* Button active: inset (pressed) */
+.neo-btn:active:not(.cta-btn):not(.submit-btn) {
+  box-shadow: var(--neo-inset-shadow);
+}

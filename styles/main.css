@@ -1,0 +1,675 @@
+/* ===========================
+   Main Styles
+   Reset, Typography, and Base Layout
+   =========================== */
+
+/* --- Box-sizing Reset --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+/* --- CSS Reset --- */
+html, body, h1, h2, h3, h4, h5, h6, p, ul, ol, li, figure, figcaption, blockquote, dl, dd {
+  margin: 0;
+  padding: 0;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+button {
+  border: none;
+  cursor: pointer;
+  font: inherit;
+  background: none;
+}
+
+input, textarea, select {
+  font: inherit;
+}
+
+/* --- Body Styles --- */
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Roboto', 'Oxygen', 'Ubuntu', sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #2d3436;
+  background-color: #e0e5ec;
+  min-height: 100vh;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* --- Container --- */
+.container {
+  width: 100%;
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+  padding-left: 1.5rem;
+  padding-right: 1.5rem;
+}
+
+/* --- Typography --- */
+h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+  color: #2d3436;
+}
+
+h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  line-height: 1.3;
+  color: #0984e3;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+h3 {
+  font-size: 1.25rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: #2d3436;
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4a5568;
+}
+
+/* --- Section Padding --- */
+section {
+  padding: 4rem 1.5rem;
+}
+
+main {
+  max-width: 1400px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* --- Header / Navigation base --- */
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: #e0e5ec;
+}
+
+/* Push main content below the fixed header */
+main {
+  padding-top: 70px;
+}
+
+/* Neomorphic raised nav bar styling */
+header.neo-raised {
+  box-shadow:
+    0 4px var(--neo-raised-blur, 16px) var(--neo-dark-shadow, #a3b1c6);
+}
+
+/* Active nav link gets inset (pressed) style */
+.nav-links a.neo-inset {
+  background: var(--neo-bg, #e0e5ec);
+  box-shadow: var(--neo-inset-shadow, inset -4px -4px 8px #ffffff, inset 4px 4px 8px #a3b1c6);
+  color: #2d3436;
+}
+
+nav {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 1rem 1.5rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.nav-logo {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0984e3;
+}
+
+.nav-links {
+  display: flex;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.nav-links a {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #4a5568;
+  padding: 0.5rem 1rem;
+  border-radius: 9999px;
+  transition: all 200ms ease;
+}
+
+.nav-links a:hover,
+.nav-links a.active {
+  color: #0984e3;
+}
+
+/* --- Hamburger (hidden on desktop) --- */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  padding: 0.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 12px;
+}
+
+/* Override pill shape from .neo-btn for hamburger */
+.hamburger.neo-btn {
+  border-radius: 12px;
+}
+
+.hamburger-line {
+  display: block;
+  width: 24px;
+  height: 3px;
+  background-color: #2d3436;
+  border-radius: 2px;
+  transition: transform 300ms ease, opacity 300ms ease;
+}
+
+/* --- Hero Section --- */
+#hero {
+  min-height: calc(100vh - 80px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  gap: 1.5rem;
+  padding: 2rem 1.5rem;
+}
+
+#hero h1 {
+  font-size: clamp(2.5rem, 5vw, 4rem);
+}
+
+.tagline {
+  font-size: clamp(1rem, 2vw, 1.25rem);
+  color: #4a5568;
+  max-width: 600px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 44px;
+  min-height: 44px;
+  border-radius: 50%;
+  font-size: 1.25rem;
+  color: #0984e3;
+}
+
+.cta-btn {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  margin-top: 1rem;
+  background-color: #0984e3;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(9, 132, 227, 0.3);
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.cta-btn:hover {
+  background-color: #0770c2;
+  box-shadow: 0 6px 16px rgba(9, 132, 227, 0.4);
+}
+
+.cta-btn:active {
+  background-color: #065fa3;
+  box-shadow: 0 2px 8px rgba(9, 132, 227, 0.3);
+}
+
+/* --- Cards Container --- */
+.cards-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+/* --- Card base styles --- */
+.neo-card,
+.cards-container > * {
+  padding: 1.5rem;
+  border-radius: 15px;
+  background-color: #e0e5ec;
+}
+
+/* --- Skills Container --- */
+.skills-container {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  width: 100%;
+}
+
+.skill-category {
+  background-color: #e0e5ec;
+  border-radius: 15px;
+  padding: 1.5rem;
+  box-shadow: var(--neo-raised-shadow);
+}
+
+.skill-category h3 {
+  margin-bottom: 1rem;
+  text-align: center;
+}
+
+.skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.skill-tag {
+  padding: 0.4rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.85rem;
+  font-weight: 500;
+  min-width: 44px;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #e0e5ec;
+  color: #0984e3;
+  box-shadow: -2px -2px 5px var(--neo-light-shadow, #ffffff), 2px 2px 5px var(--neo-dark-shadow, #a3b1c6);
+  transition: box-shadow 200ms ease;
+}
+
+/* Hover: raised → inset transition (pointer devices) */
+@media (hover: hover) {
+  .skill-tag.neo-raised:hover {
+    box-shadow: var(--neo-inset-shadow);
+  }
+}
+
+/* --- Projects Grid --- */
+.projects-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+.project-card {
+  cursor: pointer;
+}
+
+.tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin: 1rem 0;
+}
+
+.tech-tag {
+  padding: 0.4rem 1rem;
+  border-radius: 9999px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background-color: #e0e5ec;
+  color: #0984e3;
+  box-shadow: -2px -2px 5px var(--neo-light-shadow, #ffffff), 2px 2px 5px var(--neo-dark-shadow, #a3b1c6);
+}
+
+.project-bullets {
+  padding-left: 1rem;
+}
+
+.project-bullets li {
+  font-size: 0.9rem;
+  color: #4a5568;
+  margin-bottom: 0.5rem;
+  position: relative;
+  padding-left: 0.75rem;
+}
+
+.project-bullets li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #4a5568;
+}
+
+/* --- Certifications Grid --- */
+.certifications-grid {
+  display: grid;
+  gap: 2rem;
+}
+
+/* --- Certifications Carousel --- */
+.carousel-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  width: 100%;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 1.5rem;
+  overflow-x: hidden;
+  scroll-behavior: smooth;
+  padding: 1rem 0.5rem;
+  flex: 1;
+}
+
+.carousel-track .cert-card {
+  min-width: calc(50% - 0.75rem);
+  flex-shrink: 0;
+}
+
+.carousel-btn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.5rem;
+  color: #0984e3;
+  flex-shrink: 0;
+  z-index: 2;
+}
+
+.carousel-btn:hover {
+  color: #0770c2;
+}
+
+.carousel-dots {
+  display: flex;
+  justify-content: center;
+  gap: 0.5rem;
+  margin-top: 1rem;
+}
+
+.carousel-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #a3b1c6;
+  border: none;
+  cursor: pointer;
+  transition: background-color 200ms ease;
+  padding: 0;
+}
+
+.carousel-dot.active {
+  background-color: #0984e3;
+}
+
+.cert-card {
+  text-align: center;
+}
+
+.cert-card .cert-name {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.cert-card .cert-issuer {
+  font-size: 0.8rem;
+  color: #0984e3;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.4rem;
+}
+
+/* Cloud certification accent */
+.cert-card {
+  border-left: 3px solid #0984e3;
+}
+
+/* --- Contact Section --- */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.contact-link {
+  color: #2d3436;
+  font-weight: 500;
+  transition: color 200ms ease;
+}
+
+.contact-link:hover {
+  color: #0984e3;
+}
+
+.contact-social {
+  display: flex;
+  gap: 1rem;
+}
+
+/* --- Contact Form --- */
+.contact-form {
+  max-width: 600px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.form-group label {
+  font-weight: 500;
+  font-size: 0.95rem;
+  color: #2d3436;
+}
+
+.form-group input,
+.form-group textarea {
+  padding: 0.875rem 1rem;
+  border: none;
+  border-radius: 10px;
+  background-color: #e0e5ec;
+  font-size: 1rem;
+  color: #2d3436;
+  outline: none;
+  transition: all 200ms ease;
+}
+
+.form-group textarea {
+  min-height: 150px;
+  resize: vertical;
+}
+
+.form-group input:focus,
+.form-group textarea:focus {
+  outline: 2px solid #0984e3;
+  outline-offset: 2px;
+}
+
+.error-message {
+  font-size: 0.85rem;
+  color: #b91c1c;
+  min-height: 1.2em;
+}
+
+.success-message {
+  text-align: center;
+  color: #047857;
+  font-weight: 500;
+}
+
+.submit-btn {
+  padding: 0.875rem 2rem;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 9999px;
+  background-color: #0984e3;
+  color: #ffffff;
+  align-self: center;
+}
+
+.submit-btn:hover {
+  background-color: #0770c2;
+}
+
+/* --- Footer --- */
+footer {
+  text-align: center;
+  padding: 2rem 1.5rem;
+  font-size: 0.9rem;
+  color: #4a5568;
+}
+
+/* --- Modal --- */
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1.5rem;
+}
+
+.modal[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+}
+
+.modal-content {
+  position: relative;
+  max-width: 600px;
+  width: 100%;
+  max-height: 80vh;
+  overflow-y: auto;
+  padding: 2rem;
+  border-radius: 15px;
+  background-color: #e0e5ec;
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  font-size: 1.5rem;
+  min-width: 44px;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+}
+
+.modal-tech-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 1rem 0;
+}
+
+.modal-description {
+  padding-left: 1rem;
+  margin: 1rem 0;
+}
+
+.modal-description li {
+  font-size: 0.95rem;
+  color: #4a5568;
+  margin-bottom: 0.75rem;
+  padding-left: 0.75rem;
+  position: relative;
+}
+
+.modal-description li::before {
+  content: '•';
+  position: absolute;
+  left: 0;
+  color: #4a5568;
+}
+
+.modal-repo-link {
+  display: inline-block;
+  margin-top: 1rem;
+  color: #0984e3;
+  font-weight: 500;
+}
+
+/* --- Focus Indicators (Accessibility) --- */
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #0984e3;
+  outline-offset: 2px;
+}
+
+/* Nav-specific focus: ensure visible on nav background */
+.nav-links a:focus-visible {
+  outline: 2px solid #0984e3;
+  outline-offset: 2px;
+  border-radius: 9999px;
+}
+
+.nav-logo:focus-visible {
+  outline: 2px solid #0984e3;
+  outline-offset: 2px;
+  border-radius: 8px;
+}
+
+.hamburger:focus-visible {
+  outline: 2px solid #0984e3;
+  outline-offset: 2px;
+}

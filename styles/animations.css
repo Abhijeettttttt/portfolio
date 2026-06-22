@@ -1,0 +1,52 @@
+/* Animation keyframes and classes */
+
+/* Fade-in + upward translate keyframe */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Hero entrance animation — plays on page load, 500ms */
+.hero-animate {
+  animation: fadeInUp 500ms ease forwards;
+}
+
+/* Elements waiting to be animated start hidden and offset */
+.animate-target {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+/* When .animate-in is added, transition to final visible state */
+.animate-in {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 400ms ease, transform 400ms ease;
+}
+
+/* Respect prefers-reduced-motion: disable all animations */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0s !important;
+    animation-delay: 0s !important;
+    transition-duration: 0s !important;
+    transition-delay: 0s !important;
+  }
+
+  .animate-target {
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .animate-in {
+    transition: none;
+  }
+}
